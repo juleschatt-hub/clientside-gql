@@ -14,10 +14,11 @@ const SigninPage = () => {
 
   const handleSignin = async (e) => {
     e.preventDefault()
-    const data = await signin({input: state});
 
-    if(data.data.signin) {
-      setToken(data.data.signin.token);
+    const data = await signin({ input: state })
+
+    if (data.data.signin) {
+      setToken(data.data.signin.token)
       router.push('/')
     }
   }
