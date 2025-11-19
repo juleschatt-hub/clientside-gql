@@ -20,6 +20,7 @@ const SignupPage = () => {
       setToken(result.data.createUser.token)
       router.push('/')
     }
+  
   }
 
   return (
